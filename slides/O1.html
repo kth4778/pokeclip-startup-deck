@@ -1,0 +1,59 @@
+<style>
+/* PokeClip을 시작한 계기(손으로 쓴 장, Figma에서 오지 않는다). 연출은 slides/custom/origin.js
+   인쇄 화면(js/print.js)은 장을 복사하며 id 를 지우므로 #sO1 이 아니라 data-no 로 고른다 */
+.slide[data-no="O1"] .oc { background: #fff; border-radius: 28px; box-shadow: 0 8px 24px #1a265914, inset 0 0 0 3px #e5e7eb; }
+.slide[data-no="O1"] .oc > * { position: absolute; }
+.slide[data-no="O1"] .oc .dot { width: 44px; height: 44px; border-radius: 50%; background: #3b82f6; color: #fff; font-size: 24px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+.slide[data-no="O1"] .oc .tt { font-size: 38px; font-weight: 900; line-height: 44px; color: #13193a; letter-spacing: -.02em; white-space: nowrap; }
+.slide[data-no="O1"] .oc .ds { font-size: 25px; font-weight: 600; line-height: 1.42; color: #6b7387; letter-spacing: -.02em; white-space: pre; }
+.slide[data-no="O1"] .oc .ic { width: 168px; height: 168px; object-fit: contain; }
+.slide[data-no="O1"] .heroWrap { overflow: hidden; border-radius: 20px; }
+.slide[data-no="O1"] .heroWrap img { display: block; width: 100%; height: 100%; object-fit: cover; }
+/* 일주일을 세는 표: 그림 속 달력 위에 얹는다 */
+.slide[data-no="O1"] .dday { padding: 6px 26px 8px; border-radius: 999px; background: #e8449a; color: #fff; font-size: 54px; font-weight: 900; line-height: 1.1; letter-spacing: -.01em; box-shadow: 0 12px 26px rgba(232, 68, 154, .35); white-space: nowrap; }
+/* 단계 사이의 화살표 */
+.slide[data-no="O1"] .ar { position: absolute; width: 44px; height: 44px; border-radius: 50%; background: #fff; color: #3b82f6; box-shadow: 0 6px 16px rgba(30, 45, 90, .16); display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 900; z-index: 2; }
+.slide[data-no="O1"] .band { border-radius: 40px; background: #3b82f6; box-shadow: 0 14px 30px rgba(59, 130, 246, .28); }
+</style>
+<img class="bg" src="assets/img/cae7481516-1919x1080.webp" alt="">
+<div class="t tc" data-i="o1:sub" style="left:560px;top:42px;width:800px;height:50px;font-size:42px;font-weight:700;line-height:50px;color:#3b82f6"><span class="ti">PokeClip을 시작한 계기</span></div>
+<div class="t tc" data-i="o1:title" style="left:160px;top:94px;width:1600px;height:98px;font-size:82px;font-weight:900;line-height:98px;color:#13193a"><span class="ti">재밌게 본 방송이 일주일 뒤에야 올라옵니다</span></div>
+
+<div class="b oc" data-i="o1:c1" style="left:80px;top:228px;width:780px;height:650px">
+  <div class="heroWrap" data-i="o1:heroWrap" style="left:20px;top:20px;width:740px;height:493px"><img data-i="o1:hero" src="assets/origin/hero.jpg" alt="방송을 보며 영상이 올라오기를 기다리는 포키"></div>
+  <div class="dday" data-i="o1:dday" style="left:556px;top:44px">D+7</div>
+  <div class="dot" style="left:28px;top:538px">1</div>
+  <div class="tt" style="left:86px;top:538px">일주일 기다림</div>
+  <div class="ds" style="left:28px;top:594px">재밌게 본 방송도, 영상은 일주일 가까이 지나서 올라와요</div>
+</div>
+
+<div class="ar" data-i="o1:a1" style="left:858px;top:308px">▶</div>
+<div class="b oc" data-i="o1:r2" style="left:900px;top:228px;width:940px;height:204px">
+  <img class="ic" data-i="o1:i2" src="assets/origin/rewatch.png" alt="" style="left:20px;top:18px">
+  <div class="dot" style="left:212px;top:34px">2</div>
+  <div class="tt" style="left:270px;top:34px">왜 늦을까?</div>
+  <div class="ds" style="left:212px;top:94px">몇 시간짜리 방송을 사람이 처음부터
+다시 돌려 보며 재밌는 장면을 고르고 있었어요</div>
+</div>
+
+<div class="ar" data-i="o1:a2" style="left:982px;top:419px">▼</div>
+<div class="b oc" data-i="o1:r3" style="left:900px;top:451px;width:940px;height:204px">
+  <img class="ic" data-i="o1:i3" src="assets/origin/idea.png" alt="" style="left:20px;top:18px">
+  <div class="dot" style="left:212px;top:34px">3</div>
+  <div class="tt" style="left:270px;top:34px">방송 중에 바로 찾으면?</div>
+  <div class="ds" style="left:212px;top:94px">재밌는 장면을 방송 중에 바로 찾으면
+영상도 훨씬 빨리 올릴 수 있겠다</div>
+</div>
+
+<div class="ar" data-i="o1:a3" style="left:982px;top:642px">▼</div>
+<div class="b oc" data-i="o1:r4" style="left:900px;top:674px;width:940px;height:204px">
+  <img class="ic" data-i="o1:i4" src="assets/origin/market.png" alt="" style="left:20px;top:18px">
+  <div class="dot" style="left:212px;top:34px">4</div>
+  <div class="tt" style="left:270px;top:34px">얼마나 큰 문제일까?</div>
+  <div class="ds" style="left:212px;top:94px">나 혼자만의 아쉬움일까?
+시장과 시청 흐름부터 확인해 봤어요</div>
+</div>
+
+<div class="b band" data-i="o1:band" style="left:80px;top:906px;width:1760px;height:80px"></div>
+<div class="t tc vc" data-i="o1:bandText" style="left:80px;top:906px;width:1760px;height:80px;font-size:36px;font-weight:800;line-height:44px;color:#ffffff"><span class="ti">시청자로서 느낀 아쉬움에서 PokeClip이 시작됐습니다</span></div>
+<div class="t tr" data-i="o1:pg" data-n="pageno" style="left:1800px;top:1034.2px;width:53px;height:24px;font-size:20px;font-weight:500;line-height:24px;color:#000000"><span class="ti">2 / 16</span></div>

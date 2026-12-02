@@ -1,0 +1,80 @@
+<style>
+/* 지스타 인터뷰 사진 장(손으로 쓴 장, Figma에서 오지 않는다). 연출은 slides/custom/interview.js
+   장을 #sG1 이 아니라 data-no 로 고른다: 인쇄 화면(js/print.js)은 장을 복사하며 id 를 지워, #sG1 규칙이 하나도 안 먹고
+   사진이 원래 크기로 커져 PDF 14쪽을 덮었다 */
+.slide[data-no="G1"] .ivh { left: 0; top: 12px; width: 1920px; height: 100px; align-items: center; gap: 18px; font-size: 42px; font-weight: 700; line-height: 1.35; color: #3b82f6; }
+/* G-STAR 로고: Figma 원본 그림(796×319)을 높이 100px로 */
+.slide[data-no="G1"] .ivh img { height: 100px; display: block; }
+/* 로고의 「G STAR」 글자는 그림 아래쪽(높이의 44~80%)에 있어, 옆 글을 그 글자 줄 가운데로 내린다 */
+.slide[data-no="G1"] .ivh span { position: relative; top: 12px; }
+.slide[data-no="G1"] .ivc { width: var(--w); }
+.slide[data-no="G1"] .ivc .fr { position: relative; border-radius: 26px; padding: 14px; }
+.slide[data-no="G1"] .ivc .ph { display: block; width: 100%; aspect-ratio: 1.46; object-fit: cover; border-radius: 15px; }
+/* 두 번째 장면에서 바뀌어 보일 사진: 첫 사진 위에 겹쳐 두고 처음에는 숨긴다 */
+.slide[data-no="G1"] .ivc .ph2 { position: absolute; left: 14px; top: 14px; width: calc(100% - 28px); opacity: 0; }
+.slide[data-no="G1"] .ivc .tab { position: absolute; left: 22px; top: -22px; height: 46px; padding: 0 18px; border-radius: 14px; display: flex; align-items: center; gap: 8px; }
+/* 치지직: 검은 바탕 + 형광 초록 테두리, 한글 공식 로고 */
+.slide[data-no="G1"] .ivc.chz .fr { background: #141517; box-shadow: 0 0 0 3px #00ffa3, 0 18px 40px rgba(0, 0, 0, .32); }
+.slide[data-no="G1"] .ivc.chz .tab { background: #141517; box-shadow: 0 0 0 3px #00ffa3; }
+.slide[data-no="G1"] .ivc.chz .tab img { height: 22px; display: block; }
+.slide[data-no="G1"] .ivc.chz .tab img.ic { height: 26px; }
+/* SOOP: 흰 바탕 + 공식 심볼의 파랑→초록 그러데이션 테두리, 공식 로고(sooplive.co.kr 의 soop_logo.svg) */
+.slide[data-no="G1"] .ivc.soop .fr { background: linear-gradient(#fff, #fff) padding-box, linear-gradient(120deg, #0082ff, #05bcff 35%, #00f0ff 65%, #82ffb0) border-box; border: 4px solid transparent; box-shadow: 0 18px 40px rgba(0, 60, 160, .2); }
+.slide[data-no="G1"] .ivc.soop .tab { background: #fff; box-shadow: 0 6px 16px rgba(0, 60, 160, .2), 0 0 0 2px #cfe6ff; padding: 0 12px; }
+.slide[data-no="G1"] .ivc.soop .tab img { height: 34px; display: block; }
+.slide[data-no="G1"] .ivc .pill { position: relative; margin: -34px auto 0; width: max-content; display: flex; align-items: center; gap: 12px; padding: 12px 24px 12px 18px; background: #fff; border-radius: 999px; box-shadow: 0 10px 24px rgba(30, 45, 90, .2); white-space: nowrap; color: #13193a; }
+.slide[data-no="G1"] .ivc .nm { font-size: 31px; font-weight: 900; letter-spacing: -.02em; }
+.slide[data-no="G1"] .ivc .dot { width: 6px; height: 6px; border-radius: 50%; background: #c1c6d4; }
+.slide[data-no="G1"] .ivc .mt { display: flex; align-items: center; gap: 8px; font-size: 29px; font-weight: 800; }
+.slide[data-no="G1"] .ivc .mt b { color: #e5484d; font-weight: 900; }
+.slide[data-no="G1"] .ivc .mt img { height: 22px; display: block; }
+.slide[data-no="G1"] .ivc .mt img.chz { height: 30px; }
+</style>
+<img class="bg" src="assets/img/dca4da359e-1919x1080.webp" alt="">
+<div class="t tc ivh" data-n="머리말"><img src="assets/img/iv-gstar.webp" alt="G-STAR"><span>2026 현장</span></div>
+<div class="t tc" data-n="제목" style="left:0px;top:112px;width:1920px;height:111px;font-size:82px;font-weight:900;line-height:1.35;color:#13193a"><span class="ti">스트리머들을 직접 만나봤습니다</span></div>
+<!-- 틀은 그 사람이 주로 방송하는 플랫폼, 숫자는 가장 큰 채널 숫자(2026-11-26 각 플랫폼 공식 채널 화면) -->
+<div class="g ivc soop" data-n="인터뷰 · 장지수" data-r="-4" style="left:70px;top:262px;--w:470px"><div class="fr"><img class="ph" src="assets/img/iv-jangjisu.jpg" alt="장지수 인터뷰 사진"><div class="tab"><img src="assets/img/iv-soop.svg" alt="SOOP"></div></div><div class="pill"><span class="nm">장지수</span><span class="dot"></span><span class="mt"><img src="assets/img/iv-youtube.svg" alt="유튜브">구독자 <b>112만</b></span></div></div>
+<div class="g ivc chz" data-n="인터뷰 · 쩡혁" data-r="3" style="left:575px;top:248px;--w:420px"><div class="fr"><img class="ph" src="assets/img/iv-zzeonghyuk.jpg" alt="쩡혁 인터뷰 사진"><img class="ph ph2" src="assets/img/iv-zzeonghyuk-2.jpg" alt="쩡혁과 함께 찍은 사진"><div class="tab"><img class="ic" src="assets/img/iv-chzzk-icon.svg" alt=""><img src="assets/img/iv-chzzk-word.svg" alt="치지직"></div></div><div class="pill"><span class="nm">쩡혁</span><span class="dot"></span><span class="mt"><img src="assets/img/iv-youtube.svg" alt="유튜브">구독자 <b>29.2만</b></span></div></div>
+<div class="g ivc chz" data-n="인터뷰 · 청묘" data-r="-2.5" style="left:1020px;top:276px;--w:410px"><div class="fr"><img class="ph" style="object-position:center 22%" src="assets/img/iv-cheongmyo.jpg" alt="청묘 인터뷰 사진"><div class="tab"><img class="ic" src="assets/img/iv-chzzk-icon.svg" alt=""><img src="assets/img/iv-chzzk-word.svg" alt="치지직"></div></div><div class="pill"><span class="nm">청묘</span><span class="dot"></span><span class="mt"><img src="assets/img/iv-youtube.svg" alt="유튜브">구독자 <b>10.9만</b></span></div></div>
+<div class="g ivc soop" data-n="인터뷰 · 정연이" data-r="4" style="left:1450px;top:250px;--w:410px"><div class="fr"><img class="ph" src="assets/img/iv-jungyeon.jpg" alt="정연이 인터뷰 사진"><div class="tab"><img src="assets/img/iv-soop.svg" alt="SOOP"></div></div><div class="pill"><span class="nm">정연이</span><span class="dot"></span><span class="mt"><img src="assets/img/iv-youtube.svg" alt="유튜브">구독자 <b>3.8만</b></span></div></div>
+<div class="g ivc chz" data-n="인터뷰 · 식스리" data-r="3" style="left:245px;top:648px;--w:400px"><div class="fr"><img class="ph" src="assets/img/iv-sixsri.jpg" alt="식스리 인터뷰 사진"><div class="tab"><img class="ic" src="assets/img/iv-chzzk-icon.svg" alt=""><img src="assets/img/iv-chzzk-word.svg" alt="치지직"></div></div><div class="pill"><span class="nm">식스리</span><span class="dot"></span><span class="mt"><img src="assets/img/iv-youtube.svg" alt="유튜브">구독자 <b>4,420</b></span></div></div>
+<div class="g ivc chz" data-n="인터뷰 · 뮤마랭" data-r="-3.5" style="left:760px;top:660px;--w:400px"><div class="fr"><img class="ph" src="assets/img/iv-mumarang.jpg" alt="뮤마랭 인터뷰 사진"><img class="ph ph2" style="object-position:center 35%" src="assets/img/iv-mumarang-2.jpg" alt="뮤마랭과 함께 찍은 사진"><div class="tab"><img class="ic" src="assets/img/iv-chzzk-icon.svg" alt=""><img src="assets/img/iv-chzzk-word.svg" alt="치지직"></div></div><div class="pill"><span class="nm">뮤마랭</span><span class="dot"></span><span class="mt"><img class="chz" src="assets/img/iv-chzzk-icon.svg" alt="치지직">팔로워 <b>3,395</b></span></div></div>
+<div class="g ivc chz" data-n="인터뷰 · 김호씨" data-r="2" style="left:1265px;top:640px;--w:400px"><div class="fr"><img class="ph" src="assets/img/iv-kimhossi.jpg" alt="김호씨 인터뷰 사진"><div class="tab"><img class="ic" src="assets/img/iv-chzzk-icon.svg" alt=""><img src="assets/img/iv-chzzk-word.svg" alt="치지직"></div></div><div class="pill"><span class="nm">김호씨</span><span class="dot"></span><span class="mt"><img class="chz" src="assets/img/iv-chzzk-icon.svg" alt="치지직">팔로워 <b>1,096</b></span></div></div>
+<div class="t tc" data-n="출처" style="left:0px;top:1000px;width:1920px;height:28px;font-size:20px;font-weight:400;line-height:1.35;color:#6b7280"><span class="ti">채널 숫자: 각 플랫폼 공식 채널 화면 · 2026.11.26 기준</span></div>
+<!-- 한 번 넘기면 보이는 장면: 원래 지스타 장(69.html, Figma 181:5)의 구성. 쩡혁 · 뮤마랭 · 김호씨 카드가 그대로 양옆 자리로 옮겨 간다(원래 장의 사진 틀 셋과 15명 카드는 뺐다) -->
+<div class="ivB" style="position:absolute;inset:0">
+<div class="t" data-i="181:45" style="left:815px;top:39px;width:274px;height:50px;font-size:42px;font-weight:700;line-height:50px;color:#3b82f6"><span class="ti">성과와 현장 반응</span></div>
+<div class="t" data-i="181:46" style="left:410px;top:89.6px;width:1035px;height:111px;font-size:82px;font-weight:900;line-height:1.35;color:#13193a"><span class="ti">메일 556통, 그리고              현장</span></div>
+<img class="i" data-i="259:5" src="assets/img/4e78961b77-222x89.webp" alt="" style="left:1068px;top:99px;width:222px;height:89px">
+<div class="t" data-i="181:47" style="left:502px;top:203px;width:868px;height:41px;font-size:34px;font-weight:500;line-height:41px;color:#6b7280"><span class="ti">메일로 알리고, 지스타에서는 여러 스트리머를 직접 만났습니다.</span></div>
+<img class="i" data-i="185:3" data-n="영상 · 하이라이트 39초" data-video="1" data-vstyle="left:500px;top:286px;width:920px;height:518px;border-radius:26px;box-shadow:0px 12px 32px 0px #121a3b33" src="assets/img/n-185-3.webp" alt="" style="left:468px;top:266px;width:984px;height:582px">
+<div class="t" data-i="181:62" style="left:408px;top:834px;width:92px;height:24px;font-size:20px;font-weight:700;line-height:24px;color:#3b82f6"><span class="ti">생방송 채팅</span></div>
+<div class="b" data-i="181:64" style="left:525px;top:820px;width:239px;height:50px;background:#e8efff;border-radius:25px"></div>
+<div class="t" data-i="181:63" style="left:547px;top:832px;width:183px;height:26px;font-size:22px;font-weight:500;line-height:26px;color:#13193a"><span class="ti">“음원 빼주는거 좋다”</span></div>
+<div class="b" data-i="181:66" style="left:778px;top:820px;width:254px;height:50px;background:#e8efff;border-radius:25px"></div>
+<div class="t" data-i="181:65" style="left:800px;top:832px;width:197px;height:26px;font-size:22px;font-weight:500;line-height:26px;color:#13193a"><span class="ti">“편집자 필요없겠는데”</span></div>
+<div class="b" data-i="181:68" style="left:1046px;top:820px;width:214px;height:50px;background:#e8efff;border-radius:25px"></div>
+<div class="t" data-i="181:67" style="left:1068px;top:832px;width:159px;height:26px;font-size:22px;font-weight:500;line-height:26px;color:#13193a"><span class="ti">“이거 써보고싶다”</span></div>
+<div class="b" data-i="181:70" style="left:1274px;top:820px;width:239px;height:50px;background:#e8efff;border-radius:25px"></div>
+<div class="t" data-i="181:69" style="left:1296px;top:832px;width:183px;height:26px;font-size:22px;font-weight:500;line-height:26px;color:#13193a"><span class="ti">“쇼츠 매일 올리겠네”</span></div>
+<div class="b" data-i="181:71" style="left:100px;top:896px;width:1720px;height:112px;background:#ffffff;border-radius:25px;box-shadow:0px 6px 24px 0px #00000014"></div>
+<div class="t" data-i="181:72" style="left:140px;top:906.9px;width:130px;height:55px;font-size:46px;font-weight:900;line-height:1.2;color:#3b82f6"><span class="ti">556통</span></div>
+<div class="t" data-i="181:73" style="left:144px;top:966px;width:114px;height:24px;font-size:20px;font-weight:500;line-height:24px;color:#6b7280"><span class="ti">안내 메일 발송</span></div>
+<div class="t" data-i="181:74" style="left:372px;top:922px;width:26px;height:33px;font-size:28px;font-weight:700;line-height:33px;color:#9db8f5"><span class="ti">→</span></div>
+<div class="t" data-i="181:75" style="left:440px;top:906.9px;width:126px;height:55px;font-size:46px;font-weight:900;line-height:1.2;color:#3b82f6"><span class="ti">276명</span></div>
+<div class="t" data-i="181:76" style="left:444px;top:966px;width:153px;height:24px;font-size:20px;font-weight:500;line-height:24px;color:#6b7280"><span class="ti">실제 열람 (49.6%)</span></div>
+<div class="t" data-i="181:77" style="left:692px;top:922px;width:26px;height:33px;font-size:28px;font-weight:700;line-height:33px;color:#9db8f5"><span class="ti">→</span></div>
+<div class="t" data-i="181:78" style="left:760px;top:906.9px;width:100px;height:55px;font-size:46px;font-weight:900;line-height:1.2;color:#3b82f6"><span class="ti">33명</span></div>
+<div class="t" data-i="181:79" style="left:764px;top:966px;width:75px;height:24px;font-size:20px;font-weight:500;line-height:24px;color:#6b7280"><span class="ti">링크 클릭</span></div>
+<div class="b" data-i="181:80" style="left:1010px;top:916px;width:2px;height:72px;background:#e5e7eb"></div>
+<div class="t" data-i="181:81" style="left:1050px;top:910px;width:92px;height:24px;font-size:20px;font-weight:700;line-height:24px;color:#3b82f6"><span class="ti">지스타 이후</span></div>
+<div class="b" data-i="181:83" style="left:1050px;top:944px;width:172px;height:48px;background:#e8efff;border-radius:24px"></div>
+<div class="t tcb" data-i="181:82" style="left:1070px;top:956px;width:125px;height:26px;font-size:22px;font-weight:700;line-height:26px;color:#13193a"><span class="ti">먼저 연락이 옴</span></div>
+<div class="b" data-i="181:85" style="left:1234px;top:944px;width:126px;height:48px;background:#e8efff;border-radius:24px"></div>
+<div class="t tcb" data-i="181:84" style="left:1254px;top:956px;width:82px;height:26px;font-size:22px;font-weight:700;line-height:26px;color:#13193a"><span class="ti">미팅 예정</span></div>
+<div class="b" data-i="181:87" style="left:1372px;top:944px;width:172px;height:48px;background:#e8efff;border-radius:24px"></div>
+<div class="t tcb" data-i="181:86" style="left:1392px;top:956px;width:125px;height:26px;font-size:22px;font-weight:700;line-height:26px;color:#13193a"><span class="ti">기능 추가 제안</span></div>
+<div class="t" data-i="181:88" style="left:100px;top:1040px;width:457px;height:20px;font-size:17px;font-weight:400;line-height:20px;color:#6b7280"><span class="ti">메일: PostHog · 2026.11.25 기준 · 자동 열람과 보안 검사 클릭 제외</span></div>
+</div>
+<div class="t tr" data-n="pageno" style="left:1790px;top:1034.2px;width:63px;height:24px;font-size:20px;font-weight:500;line-height:24px;color:#000000"><span class="ti">16 / 16</span></div>
